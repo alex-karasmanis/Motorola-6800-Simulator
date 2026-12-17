@@ -1,6 +1,6 @@
 # Motorola 6800 Simulator
 
-A Java simulator of a Motorola 6800 microcomputer "trainer". It simulater the CPU along with a small set of memory-mapped peripherals: a keypad, a 6-digit seven-segment display, a traffic light, and a rotary dial (absolute encoder). A monitor ROM boots the machine and lets you launch user programs from the keypad.
+A Java simulator of a Motorola 6800 microcomputer. It simulates the CPU behaviour along with a small set of memory-mapped peripherals: a keypad, a 6-digit seven-segment display, a traffic light, and a rotary dial (absolute encoder). A monitor ROM boots the machine and lets you launch user programs from the keypad.
 
 ## Credits
 
